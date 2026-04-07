@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Virat Kohli Profile</title>
+</head>
+
+<body>
+
+    <center>
+        <h1>Virat Kohli</h1>
+        <h3>Indian Cricketer</h3>
+    </center>
+
+    <hr>
+
+    <h2>Profile Picture</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCn-TbanZWBS1uNFOOkr8QavCC0A9p-4SaFw&s" 
+         alt="Virat Kohli" 
+         width="250">
+
+    <hr>
+
+    <h2>Personal Information</h2>
+    <p><b>Full Name:</b> Virat Kohli</p>
+    <p><b>Date of Birth:</b> 5 November 1988</p>
+    <p><b>Birth Place:</b> Delhi, India</p>
+    <p><b>Nationality:</b> Indian</p>
+    <p><b>Profession:</b> Cricketer</p>
+
+    <hr>
+
+    <h2>Career Information</h2>
+
+    <table border="1">
+        <tr>
+            <th>Format</th>
+            <th>Role</th>
+            <th>Debut year</th>
+        </tr>
+        <tr>
+            <td>Test</td>
+            <td>Batsman</td>
+            <td>2011</td>
+        </tr>
+        <tr>
+            <td>ODI</td>
+            <td>Batsman</td>
+            <td>2008</td>
+        </tr>
+        <tr>
+            <td>T20</td>
+            <td>Batsman</td>
+            <td>2010</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Achievements</h2>
+    <ul>
+        <li>Former Captain of Indian Cricket Team</li>
+        <li>ICC Cricketer of the Year</li>
+        <li>One of the fastest batsmen to score 8000+ runs in ODI</li>
+        <li>Arjuna Award Winner</li>
+        <li>Most runs in a single IPL season (973 runs in 2016).</li>
+        <li>Most centuries in ODI cricket (50+ centuries).</li>
+        <li>>Only player to average 50+ in all three formats for a long period.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Hobbies</h2>
+    <ol>
+        <li>Fitness Training</li>
+        <li>Traveling</li>
+        <li>Listening to Music</li>
+    </ol>
+
+    <hr>
+
+    <h2>About Virat Kohli</h2>
+    <p>
+       <li><i>Virat Kohli</i> is one of the most successful and talented cricketers 
+        in the history of Indian cricket.</li>
+       <li>He is known for his aggressivebatting style and strong leadership skills.</li>
+       <li>He has inspired millions of young players across the world.</li>
+       <li>He has received awards like the Padma Shri for his achievements.</li>
+    </p>
+
+</body>
+</html>
